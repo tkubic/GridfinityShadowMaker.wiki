@@ -35,6 +35,8 @@ The program works by taking color photos, converting them to greyscale, then con
   - Note: Using this method, you may be able to get away without a light board and take photos of tools on a white sheet of paper.
 - **Cropping:** Be sure to crop the borders of the image to ensure the entire background is white.
 
+For more information about taking and editing photos see the [Images Wiki Page](https://github.com/tkubic/GridfinityShadowMaker/wiki/Images)
+
 ### Creating the DXF Drawing File
 When using the Picture to DXF program, click "Process image" and then select your photo. Input a threshold value that works for your lighting condition; some experimentation will be needed here. A value of 145-160 is good for images taken on a light board.
 
