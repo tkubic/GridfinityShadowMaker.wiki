@@ -47,7 +47,7 @@ Each tab in the UI represents one step. Work left to right.
 > ⚠️ If the tool doesn’t fit later, this step is almost always the reason.
 
 ✅ **Required reading (this prevents 80% of problems):**  
-[**Taking an Image (Critical Deep Dive)**](../Taking-an-Image-Deep-Dive)
+[**Taking an Image (Critical Deep Dive)**](./Taking-an-Image-Deep-Dive)
 
 ### Step 2 — Clean the Image
 - Crop so the background is white
