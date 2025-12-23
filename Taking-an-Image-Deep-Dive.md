@@ -65,7 +65,19 @@ Good images often require **zero post-processing**.
 > ⚠️ **Critical Mistake:**  
 > Trying to "make it work" without a light board in production use.
 
-📸 **PHOTO:** Side-by-side: tool on light board vs tool on table with shadows.
+📸 **PHOTO:** Scaling token comparison
+
+<table>
+  <tr>
+    <th>❌ No Light Board</th>
+    <th>✅ Light Board</th>
+  </tr>
+  <tr>
+    <td><img src="images/1-token.jpg" width="300"></td>
+    <td><img src="images/2-token.jpg" width="300"></td>
+  </tr>
+</table>
+
 
 ---
 
@@ -77,7 +89,19 @@ Good images often require **zero post-processing**.
 
 Close-up photos introduce **perspective distortion**, which is often invisible until printing.
 
-📸 **PHOTO:** Same tool photographed close-up vs far away with zoom.
+📸 **PHOTO:** Perspective distortion example
+
+<table>
+  <tr>
+    <th>❌ Too Close (Distorted)</th>
+    <th>✅ Far Away + Zoom</th>
+  </tr>
+  <tr>
+    <td><img src="images/1-perspective.jpg" width="300"></td>
+    <td><img src="images/2-perspective.jpg" width="300"></td>
+  </tr>
+</table>
+
 
 ---
 
