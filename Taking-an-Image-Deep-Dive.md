@@ -49,7 +49,7 @@ This page exists so you don’t have to learn that the hard way.
 - Must be visible and unobstructed in **every image**
 - All dimensions are derived from this reference
 
-📸 **PHOTO:** Token placed next to a tool on a light board, fully visible and not touching the tool.
+![Proper photo with Token](images/0-token.png)
 
 ---
 
