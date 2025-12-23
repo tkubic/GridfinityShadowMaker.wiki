@@ -53,7 +53,7 @@ Each tab in the UI represents one step. Work left to right.
 > ⚠️ If the tool doesn’t fit later, this step is almost always the reason.
 
 ✅ **Required reading (this prevents 80% of problems):**  
-[**Taking an Image (Critical Deep Dive)**](./Taking-an-Image:-Critical-Deep-Dive)
+[**Taking an Image (Critical Deep Dive)**](./Taking-an-Image-Deep-Dive.md)
 
 📸 **PHOTO:** Perspective distortion example
 <table>
@@ -175,7 +175,7 @@ Factories should remain consistent. If colors vary, they should vary **by factor
 Cause: Image distortion (distance, tilt, poor contrast)  
 Fix: Re-take photo (distance + zoom + light board)
 
-👉 See: [**Taking an Image (Critical Deep Dive)**](./Taking-an-Image:-Critical-Deep-Dive)
+👉 See: [**Taking an Image (Critical Deep Dive)**](./Taking-an-Image-Deep-Dive.md)
 
 
 ---
