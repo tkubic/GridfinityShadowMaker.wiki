@@ -7,6 +7,10 @@ This page is a **deep dive** into image capture — the single most important st
 If you are new, start with the **Home** page first.  
 This page exists to explain *why* image quality matters and how to get it right **every time**, especially in production environments.
 
+![Example of a proper capture image using a light board and correct camera distance](images/Pin%20Vise%20Large.jpg)
+
+*Example of a clean, high-contrast photo taken on a light board with correct camera distance and alignment.  
+This is the quality standard to aim for.*
 ---
 
 ## Why Image Quality Matters

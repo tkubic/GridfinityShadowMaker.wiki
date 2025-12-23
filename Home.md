@@ -1,5 +1,36 @@
 # Gridfinity Shadow Maker Wiki
 
+## 📸 Screenshots & Demo
+
+Below is a short demo video showing the complete Gridfinity Shadow Maker workflow from photo capture to print.
+
+[![Watch the Gridfinity Shadow Maker demo](https://img.youtube.com/vi/Aso7XpVL_yk/maxresdefault.jpg)](https://youtu.be/Aso7XpVL_yk)
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="images/2%20Trace%20Object.png" width="420" alt="Trace Object">
+      <br><sub>Trace Object — capture and prepare the tool image</sub>
+    </td>
+    <td align="center">
+      <img src="images/3%202D%20Canvas.png" width="420" alt="2D Canvas">
+      <br><sub>2D Canvas — arrange tools, text, and cutouts</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="images/4%203D%20Viewer.png" width="420" alt="3D Viewer">
+      <br><sub>3D Viewer — preview the finished shadow board</sub>
+    </td>
+    <td align="center">
+      <img src="images/5%20orcastudio%20example.png" width="420" alt="OrcaSlicer example">
+      <br><sub>Slicer — apply color and prepare for printing</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Purpose & Audience
 
 **Gridfinity Shadow Maker (GSM)** is a fast, flexible way to create **production-ready Gridfinity shadow boards** using only a camera, a 3D printer, and an inexpensive light trace board.
@@ -17,7 +48,7 @@ This wiki is written so:
 - A **Continuous Improvement Specialist** can become the local expert
 - Factories can deploy GSM **without the creator being present**
 
-![Complete Drawer](images/complete%20drawer.jpg)
+![Completed drawer with installed shadow boards](images/complete%20drawer.jpg)
 
 ---
 
@@ -38,7 +69,7 @@ Perfection comes later. Speed comes first.
 
 Each tab in the UI represents one step. Work left to right.
 
-![GSM Workflow Tabs](images/Workflow-Overview.png)
+![Workflow overview showing GSM tabs](images/Workflow-Overview.png)
 
 ---
 
@@ -55,15 +86,15 @@ Each tab in the UI represents one step. Work left to right.
 ✅ **Required reading (this prevents 80% of problems):**  
 [**Taking an Image (Critical Deep Dive)**](./Taking-an-Image-Deep-Dive)
 
-📸 **PHOTO:** Perspective distortion example
+📸 **PHOTO:** Perspective distortion comparison
 <table>
   <tr>
     <th>❌ Too Close (Distorted)</th>
     <th>✅ Far Away + Zoom</th>
   </tr>
   <tr>
-    <td><img src="images/1-perspective.jpg" width="300"></td>
-    <td><img src="images/2-perspective.jpg" width="300"></td>
+    <td><img src="images/1-perspective.jpg" width="420"></td>
+    <td><img src="images/2-perspective.jpg" width="420"></td>
   </tr>
 </table>
 
@@ -74,18 +105,17 @@ Each tab in the UI represents one step. Work left to right.
 - Mask or brush out unwanted areas
 - Save
 
-📸 **PHOTO:** Raw vs Cleaned Photo
+📸 **PHOTO:** Raw vs cleaned image
 <table>
   <tr>
-    <th>❌ Raw Photo (not cropped, not touched up)</th>
+    <th>❌ Raw photo</th>
     <th>✅ Cropped and cleaned</th>
   </tr>
   <tr>
-    <td><img src="images/12-example adjustable wrench 1 (1).JPEG" width="300"></td>
-    <td><img src="images/13-example adjustable wrench 1 (2).JPEG" width="300"></td>
+    <td><img src="images/12-example adjustable wrench 1 (1).JPEG" width="420"></td>
+    <td><img src="images/13-example adjustable wrench 1 (2).JPEG" width="420"></td>
   </tr>
 </table>
-
 
 ---
 
@@ -94,12 +124,11 @@ Each tab in the UI represents one step. Work left to right.
 - Transfer the trace to the canvas
 - Use default tolerance (**0.1 in**) unless you know why not to
 
-📸 **PHOTO:** Poor Threshold Values
-
+📸 **PHOTO:** Threshold and offset tuning
 <table>
   <tr>
-    <th>❌ Threshold too low, Offset too low</th>
-    <th>✅ Increased Threshold, Increased Offset</th>
+    <th>❌ Threshold too low / Offset too small</th>
+    <th>✅ Increased threshold and offset</th>
   </tr>
   <tr>
     <td><img src="images/3-hard-traced-offset.png" width="300"></td>
@@ -114,13 +143,13 @@ Each tab in the UI represents one step. Work left to right.
 - Add finger slots or text if needed
 - Set cut depth
 
-![2D canvas with tool outline, text, and finger slot](images/canvas.png)
+![2D canvas showing tool outline, text, and finger slot](images/canvas.png)
 
 ---
 
 ### Step 5 — Generate the 3D Model
 - Generate STL
-- Preview to assure you got what you intended
+- Preview to ensure the result matches intent
 
 ![3D viewer showing finished shadow board](images/stl%20render.png)
 
@@ -139,15 +168,15 @@ Each tab in the UI represents one step. Work left to right.
 These standards reduce rework and keep factories consistent.
 
 ### Board size
-- Maximum Size: **5×6** Gridfinity units
-- Modular boards are preferred (avoid giant “one-board-per-drawer” thinking)
+- Maximum size: **5×6** Gridfinity units
+- Modular boards are preferred (avoid one large board per drawer)
 
 ---
 
 ### Printer standard
- - **Bambu Labs P2S** (recommended)
-   - **Reasons:** Reliability; readily available replacement parts; ease of use (color touchscreen); affordable cost and generally quick to acquire.
-   - **Build-plate guidance:** Bigger is not always better — prefer multiple smaller printers over one very large machine. Think modular boards and many printers rather than one oversized print bed.
+- **Bambu Labs P2S** (recommended)  
+  - Reliable, easy to support, and quick to deploy  
+  - Prefer multiple smaller printers over one oversized machine
 
 ---
 
@@ -155,15 +184,14 @@ These standards reduce rework and keep factories consistent.
 - **PLA** (default)
 - **68D TPU** (high-use / heavy tools)
 
-📸 **IMAGE PLACEHOLDER:**  
-Same tool printed in PLA vs TPU.
+📸 **PHOTO:** Same tool printed in PLA vs TPU (durability comparison)
 
 ---
 
 ### Color standard
 - Base: **matte black**
 - Cuts/Text: **matte red & white**
-- Status cue: **PLA Basic green** (go/no-go)
+- Status cue: **PLA Basic green** (go / no-go)
 
 Factories should remain consistent. If colors vary, they should vary **by factory**, not by person.
 
@@ -177,9 +205,7 @@ Fix: Re-take photo (distance + zoom + light board)
 
 👉 See: [**Taking an Image (Critical Deep Dive)**](./Taking-an-Image-Deep-Dive)
 
-
 ---
-
 
 ## Why GSM Exists
 
